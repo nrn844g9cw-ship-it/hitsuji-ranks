@@ -1,193 +1,7 @@
 {
- "updatedAt": "2026-12-03T20:39:35+09:00",
+ "updatedAt": "2026-12-04T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-05": [
-   {
-    "time": "08:50",
-    "country": "日本",
-    "name": "日)BOJ議事要旨公表(9月17日・18日開催分)",
-    "rank": "○",
-    "forecast": "-",
-    "previous": "-"
-   },
-   {
-    "time": "09:30",
-    "country": "オーストラリア",
-    "name": "豪)貿易収支",
-    "rank": "◎",
-    "forecast": "+10.00億",
-    "previous": "+4.95億"
-   },
-   {
-    "time": "12:35",
-    "country": "日本",
-    "name": "日)10年利付国債入札",
-    "rank": "○",
-    "forecast": "-",
-    "previous": ""
-   },
-   {
-    "time": "16:00",
-    "country": "ドイツ",
-    "name": "独)製造業受注 [前月比/前年比]",
-    "rank": "△",
-    "forecast": "+4.5%",
-    "previous": "-10.6%"
-   },
-   {
-    "time": "16:45",
-    "country": "フランス",
-    "name": "仏)鉱工業生産 [前月比/前年比]",
-    "rank": "△",
-    "forecast": "+0.3%",
-    "previous": "-0.3%"
-   },
-   {
-    "time": "16:45",
-    "country": "フランス",
-    "name": "仏)製造業生産指数 [前月比/前年比]",
-    "rank": "△",
-    "forecast": "-",
-    "previous": "+0.3%"
-   },
-   {
-    "time": "17:00",
-    "country": "スイス",
-    "name": "ス)失業率",
-    "rank": "×",
-    "forecast": "3.0%",
-    "previous": "3.0%"
-   },
-   {
-    "time": "18:30",
-    "country": "英国",
-    "name": "英)建設業PMI",
-    "rank": "○",
-    "forecast": "46.5",
-    "previous": "46.1"
-   },
-   {
-    "time": "19:00",
-    "country": "ユーロ圏",
-    "name": "欧)生産者物価指数 [前月比/前年比]",
-    "rank": "×",
-    "forecast": "+2.5%",
-    "previous": "+1.9%"
-   },
-   {
-    "time": "19:30",
-    "country": "米国",
-    "name": "米)チャレンジャー人員削減予定数",
-    "rank": "C",
-    "forecast": "-",
-    "previous": "-19.9%"
-   },
-   {
-    "time": "21:00",
-    "country": "英国",
-    "name": "英)BOE政策金利＆声明発表",
-    "rank": "◎",
-    "forecast": "25bp 利上げ 4.00%",
-    "previous": "3.75% 据え置き"
-   },
-   {
-    "time": "21:00",
-    "country": "英国",
-    "name": "英)BOE議事録公表",
-    "rank": "◎",
-    "forecast": "-",
-    "previous": "-"
-   },
-   {
-    "time": "21:00",
-    "country": "英国",
-    "name": "英)BOE四半期金融政策報告",
-    "rank": "◎",
-    "forecast": "-",
-    "previous": "-"
-   },
-   {
-    "time": "21:30",
-    "country": "英国",
-    "name": "英)ベイリーBOE総裁の記者会見",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "21:40",
-    "country": "スイス",
-    "name": "ス)シュレーゲルSNB総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "22:30",
-    "country": "米国",
-    "name": "米)新規失業保険申請件数",
-    "rank": "AA",
-    "forecast": "19.6万件",
-    "previous": "19.4万件"
-   },
-   {
-    "time": "22:30",
-    "country": "米国",
-    "name": "米)第3四半期非農業部門労働生産性【速報値】",
-    "rank": "BB",
-    "forecast": "+2.5%",
-    "previous": "+1.4%"
-   },
-   {
-    "time": "22:50",
-    "country": "米国",
-    "name": "米)ハマック：クリーブランド連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "23:10",
-    "country": "米国",
-    "name": "米)バーキン：リッチモンド連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "24:30",
-    "country": "カナダ",
-    "name": "加)マックレムBOC総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "24:30",
-    "country": "米国",
-    "name": "米)週間天然ガス貯蔵量",
-    "rank": "B",
-    "forecast": "-",
-    "previous": "+80"
-   },
-   {
-    "time": "26:45",
-    "country": "ドイツ",
-    "name": "独)ナーゲル独連銀総裁の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "27:00",
-    "country": "ユーロ",
-    "name": "欧)ラガルドECB総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   }
-  ],
   "2026-11-06": [
    {
     "time": "09:00",
@@ -2890,7 +2704,7 @@
     "country": "ユーロ圏",
     "name": "欧)小売売上高 [前月比/前年比]",
     "rank": "×",
-    "forecast": "+0.4%",
+    "forecast": "+0.3%",
     "previous": "-0.7%"
    },
    {
@@ -2898,7 +2712,7 @@
     "country": "カナダ",
     "name": "加)失業率",
     "rank": "◎",
-    "forecast": "6.6%",
+    "forecast": "6.7%",
     "previous": "6.7%"
    },
    {
@@ -2908,6 +2722,14 @@
     "rank": "SS",
     "forecast": "+9.0万人",
     "previous": "+16.5万人"
+   },
+   {
+    "time": "23:30",
+    "country": "ドイツ",
+    "name": "独)ナーゲル独連銀総裁の発言",
+    "rank": "△",
+    "forecast": "要人発言",
+    "previous": ""
    },
    {
     "time": "24:00",
@@ -2922,16 +2744,8 @@
     "country": "米国",
     "name": "米)ミシガン大学消費者信頼感指数【速報値】",
     "rank": "AA",
-    "forecast": "52.5",
+    "forecast": "53.1",
     "previous": "51.5"
-   },
-   {
-    "time": "24:30",
-    "country": "ドイツ",
-    "name": "独)ナーゲル独連銀総裁の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
    }
   ]
  }
