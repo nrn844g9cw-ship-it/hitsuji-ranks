@@ -1,97 +1,7 @@
 {
- "updatedAt": "2026-12-07T05:26:38+09:00",
+ "updatedAt": "2026-12-07T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-09": [
-   {
-    "time": "10:30",
-    "country": "中国",
-    "name": "中)消費者物価指数",
-    "rank": "○",
-    "forecast": "+0.8%",
-    "previous": "+0.9%"
-   },
-   {
-    "time": "10:30",
-    "country": "中国",
-    "name": "中)生産者物価指数",
-    "rank": "○",
-    "forecast": "+5.3%",
-    "previous": "+5.0%"
-   },
-   {
-    "time": "14:00",
-    "country": "日本",
-    "name": "日)景気先行CI指数【速報値】",
-    "rank": "×",
-    "forecast": "116.6",
-    "previous": "118.0"
-   },
-   {
-    "time": "16:00",
-    "country": "ドイツ",
-    "name": "独)貿易収支",
-    "rank": "×",
-    "forecast": "+187億",
-    "previous": "+195億"
-   },
-   {
-    "time": "22:40",
-    "country": "米国",
-    "name": "米)ボウマンFRB副議長の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "24:00",
-    "country": "米国",
-    "name": "米)卸売在庫【確報値】",
-    "rank": "C",
-    "forecast": "+0.6%",
-    "previous": "+0.6%"
-   },
-   {
-    "time": "24:00",
-    "country": "米国",
-    "name": "米)グールズビー：シカゴ連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "26:15",
-    "country": "米国",
-    "name": "米)バーキン：リッチモンド連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "26:25",
-    "country": "英国",
-    "name": "英)ベイリーBOE総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "27:00",
-    "country": "米国",
-    "name": "米)3年債入札",
-    "rank": "A",
-    "forecast": "580億ドル",
-    "previous": ""
-   },
-   {
-    "time": "-",
-    "country": "米国",
-    "name": "米)注目度の高い経済指標の発表はない",
-    "rank": "",
-    "forecast": "-",
-    "previous": "-"
-   }
-  ],
   "2026-11-10": [
    {
     "time": "08:30",
@@ -2688,7 +2598,7 @@
     "country": "米国",
     "name": "米)消費者信用残高",
     "rank": "C",
-    "forecast": "+130.00億",
+    "forecast": "+141.00億",
     "previous": "+278.39億"
    },
    {
