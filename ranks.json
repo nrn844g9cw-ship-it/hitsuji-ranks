@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T05:26:38+09:00",
+ "updatedAt": "2026-12-08T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
   "2026-11-10": [
@@ -2625,7 +2625,7 @@
     "name": "NZ)第3四半期製造業売上高",
     "rank": "△",
     "forecast": "-",
-    "previous": "+0.8%"
+    "previous": "+3.1%"
    },
    {
     "time": "08:50",
@@ -2640,7 +2640,7 @@
     "country": "日本",
     "name": "日)貿易収支(国際収支)",
     "rank": "△",
-    "forecast": "-2099億",
+    "forecast": "-2167億",
     "previous": "-1875億"
    },
    {
@@ -2648,7 +2648,7 @@
     "country": "日本",
     "name": "日)経常収支(国際収支)",
     "rank": "×",
-    "forecast": "+27686億",
+    "forecast": "+27691億",
     "previous": "+23723億"
    },
    {
@@ -2664,7 +2664,7 @@
     "country": "中国",
     "name": "中)貿易収支",
     "rank": "○",
-    "forecast": "+1187.0億",
+    "forecast": "+1220.0億",
     "previous": "+1052.8億"
    },
    {
@@ -2696,7 +2696,7 @@
     "country": "日本",
     "name": "日)景気ウォッチャー調査[現状判断DI]",
     "rank": "×",
-    "forecast": "45.7",
+    "forecast": "45.6",
     "previous": "46.1"
    },
    {
@@ -2704,7 +2704,7 @@
     "country": "ドイツ",
     "name": "独)鉱工業生産 [前月比/前年比]",
     "rank": "△",
-    "forecast": "±0.0%",
+    "forecast": "-0.1%",
     "previous": "+0.7%"
    },
    {
@@ -2728,7 +2728,7 @@
     "country": "米国",
     "name": "米)NFIB中小企業楽観指数",
     "rank": "C",
-    "forecast": "98.1",
+    "forecast": "98.2",
     "previous": "97.8"
    },
    {
@@ -2736,7 +2736,7 @@
     "country": "カナダ",
     "name": "加)貿易収支",
     "rank": "○",
-    "forecast": "+48.9億",
+    "forecast": "+49.0億",
     "previous": "+53.5億"
    },
    {
@@ -2744,7 +2744,7 @@
     "country": "米国",
     "name": "米)貿易収支",
     "rank": "A",
-    "forecast": "-1190億",
+    "forecast": "-1193億",
     "previous": "-1050億"
    },
    {
@@ -2752,7 +2752,7 @@
     "country": "米国",
     "name": "米)第3四半期非農業部門労働生産性【改定値】",
     "rank": "BB",
-    "forecast": "+4.2%",
+    "forecast": "+4.5%",
     "previous": "+3.6%"
    },
    {
