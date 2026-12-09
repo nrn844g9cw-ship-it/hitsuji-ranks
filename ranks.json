@@ -1,153 +1,7 @@
 {
- "updatedAt": "2026-12-08T20:39:34+09:00",
+ "updatedAt": "2026-12-09T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-10": [
-   {
-    "time": "08:30",
-    "country": "オーストラリア",
-    "name": "豪)ウエストパック消費者信頼感指数",
-    "rank": "△",
-    "forecast": "-",
-    "previous": "80.4"
-   },
-   {
-    "time": "08:50",
-    "country": "日本",
-    "name": "日)貿易収支(国際収支)",
-    "rank": "△",
-    "forecast": "-2258億",
-    "previous": "-6877億"
-   },
-   {
-    "time": "08:50",
-    "country": "日本",
-    "name": "日)経常収支(国際収支)",
-    "rank": "×",
-    "forecast": "+33000億",
-    "previous": "+40620億"
-   },
-   {
-    "time": "08:50",
-    "country": "日本",
-    "name": "日)日銀金融政策決定会合における主な意見の公表(10月29日・30日開催分)",
-    "rank": "◎",
-    "forecast": "-",
-    "previous": "-"
-   },
-   {
-    "time": "09:30",
-    "country": "オーストラリア",
-    "name": "豪)NAB企業景況感指数",
-    "rank": "△",
-    "forecast": "-",
-    "previous": "-1"
-   },
-   {
-    "time": "未定",
-    "country": "中国",
-    "name": "中)貿易収支",
-    "rank": "○",
-    "forecast": "+1258.0億",
-    "previous": "+1335.3億"
-   },
-   {
-    "time": "12:35",
-    "country": "日本",
-    "name": "日)30年利付国債入札",
-    "rank": "○",
-    "forecast": "-",
-    "previous": ""
-   },
-   {
-    "time": "14:00",
-    "country": "日本",
-    "name": "日)景気ウォッチャー調査[現状判断DI]",
-    "rank": "×",
-    "forecast": "47.1",
-    "previous": "47.0"
-   },
-   {
-    "time": "17:30",
-    "country": "英国",
-    "name": "英)ブリーデンBOE副総裁の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "18:00",
-    "country": "米国",
-    "name": "米)ウォラーFRB理事の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "20:00",
-    "country": "米国",
-    "name": "米)NFIB中小企業楽観指数",
-    "rank": "C",
-    "forecast": "97.9",
-    "previous": "97.9"
-   },
-   {
-    "time": "21:30",
-    "country": "英国",
-    "name": "英)ロンバルデッリBOE副総裁の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "22:30",
-    "country": "米国",
-    "name": "米)消費者物価指数 [前月比/前年比]",
-    "rank": "SS",
-    "forecast": "+0.3%",
-    "previous": "+0.6%"
-   },
-   {
-    "time": "24:50",
-    "country": "米国",
-    "name": "米)ローガン：ダラス連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "27:00",
-    "country": "米国",
-    "name": "米)10年債入札",
-    "rank": "S",
-    "forecast": "420億ドル",
-    "previous": ""
-   },
-   {
-    "time": "27:30",
-    "country": "英国",
-    "name": "英)ピルMPC理事の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "27:30",
-    "country": "米国",
-    "name": "米)シュミッド：カンザスシティ連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "29:30",
-    "country": "米国",
-    "name": "米)ボウマンFRB副議長の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   }
-  ],
   "2026-11-11": [
    {
     "time": "08:30",
@@ -2810,7 +2664,7 @@
     "country": "ドイツ",
     "name": "独)貿易収支",
     "rank": "×",
-    "forecast": "+170億",
+    "forecast": "+164億",
     "previous": "+156億"
    },
    {
@@ -2842,7 +2696,7 @@
     "country": "米国",
     "name": "米)中古住宅販売件数",
     "rank": "A",
-    "forecast": "368万件",
+    "forecast": "365万件",
     "previous": "375万件"
    },
    {
