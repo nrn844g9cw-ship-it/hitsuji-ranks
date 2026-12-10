@@ -1,81 +1,7 @@
 {
- "updatedAt": "2026-12-10T05:26:38+09:00",
+ "updatedAt": "2026-12-10T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-11": [
-   {
-    "time": "08:30",
-    "country": "米国",
-    "name": "米)ボウマンFRB副議長の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "08:30",
-    "country": "米国",
-    "name": "米)ポールソン：フィラデルフィア連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "08:30",
-    "country": "米国",
-    "name": "米)グールズビー：シカゴ連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "15:00",
-    "country": "日本",
-    "name": "日)工作機械受注",
-    "rank": "×",
-    "forecast": "-",
-    "previous": "+60.4%"
-   },
-   {
-    "time": "16:00",
-    "country": "ドイツ",
-    "name": "独)消費者物価指数【改定値】 [前月比/前年比]",
-    "rank": "△",
-    "forecast": "-0.2%",
-    "previous": "-0.2%"
-   },
-   {
-    "time": "17:15",
-    "country": "ドイツ",
-    "name": "独)ナーゲル独連銀総裁の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "18:45",
-    "country": "ユーロ圏",
-    "name": "欧)ラガルドECB総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "21:00",
-    "country": "米国",
-    "name": "米)MBA住宅ローン申請指数",
-    "rank": "C",
-    "forecast": "-",
-    "previous": "-1.2%"
-   },
-   {
-    "time": "-",
-    "country": "米国",
-    "name": "米)注目度の高い経済指標の発表はない",
-    "rank": "",
-    "forecast": "-",
-    "previous": "-"
-   }
-  ],
   "2026-11-12": [
    {
     "time": "08:50",
@@ -2818,7 +2744,7 @@
     "country": "米国",
     "name": "米)新規失業保険申請件数",
     "rank": "AA",
-    "forecast": "19.3万件",
+    "forecast": "19.1万件",
     "previous": "18.1万件"
    },
    {
@@ -2826,7 +2752,7 @@
     "country": "米国",
     "name": "米)消費者物価指数 [前月比/前年比]",
     "rank": "SS",
-    "forecast": "±0.0%",
+    "forecast": "-0.1%",
     "previous": "+0.4%"
    },
    {
