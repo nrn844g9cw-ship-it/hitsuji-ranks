@@ -1,137 +1,7 @@
 {
- "updatedAt": "2026-12-15T05:26:38+09:00",
+ "updatedAt": "2026-12-15T20:39:37+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-16": [
-   {
-    "time": "08:50",
-    "country": "日本",
-    "name": "日)第3四半期GDP【速報値】 [前期比/前期比年率]",
-    "rank": "◎",
-    "forecast": "+0.1%",
-    "previous": "+0.4%"
-   },
-   {
-    "time": "09:01",
-    "country": "英国",
-    "name": "英)ライトムーブ住宅価格 [前月比/前年比]",
-    "rank": "×",
-    "forecast": "-",
-    "previous": "+1.0%"
-   },
-   {
-    "time": "11:00",
-    "country": "中国",
-    "name": "中)鉱工業生産",
-    "rank": "○",
-    "forecast": "+5.3%",
-    "previous": "+5.5%"
-   },
-   {
-    "time": "11:00",
-    "country": "中国",
-    "name": "中)小売売上高",
-    "rank": "○",
-    "forecast": "+0.8%",
-    "previous": "+1.1%"
-   },
-   {
-    "time": "11:00",
-    "country": "中国",
-    "name": "中)固定資産投資",
-    "rank": "○",
-    "forecast": "-7.0%",
-    "previous": "-7.2%"
-   },
-   {
-    "time": "12:35",
-    "country": "日本",
-    "name": "日)10年物価連動国債入札",
-    "rank": "○",
-    "forecast": "-",
-    "previous": ""
-   },
-   {
-    "time": "13:00",
-    "country": "日本",
-    "name": "日)高田日銀審議委員の発言(講演)",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "13:30",
-    "country": "日本",
-    "name": "日)鉱工業生産【確報値】 [前月比/前年比]",
-    "rank": "×",
-    "forecast": "-",
-    "previous": "+2.2%"
-   },
-   {
-    "time": "19:00",
-    "country": "ユーロ圏",
-    "name": "欧)鉱工業生産 [前月比/前年比]",
-    "rank": "△",
-    "forecast": "+0.3%",
-    "previous": "-0.5%"
-   },
-   {
-    "time": "19:00",
-    "country": "米国",
-    "name": "米)バーFRB理事の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "22:30",
-    "country": "カナダ",
-    "name": "加)消費者物価指数[前月比/前年比]",
-    "rank": "◎",
-    "forecast": "+0.3%",
-    "previous": "+0.1%"
-   },
-   {
-    "time": "22:30",
-    "country": "米国",
-    "name": "米)NY連銀製造業景気指数",
-    "rank": "A",
-    "forecast": "+17.5",
-    "previous": "+25.5"
-   },
-   {
-    "time": "23:05",
-    "country": "米国",
-    "name": "米)ウィリアムズ：NY連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "26:00",
-    "country": "米国",
-    "name": "米)ウォーシュFRB議長の発言",
-    "rank": "S",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "29:00",
-    "country": "ニュージーランド",
-    "name": "NZ)RBNZ金融安定報告書公表",
-    "rank": "◎",
-    "forecast": "-",
-    "previous": "-"
-   },
-   {
-    "time": "翌 08:00",
-    "country": "オーストラリア",
-    "name": "豪)ブロックRBA総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   }
-  ],
   "2026-11-17": [
    {
     "time": "07:50",
@@ -2666,7 +2536,7 @@
     "country": "中国",
     "name": "中)小売売上高",
     "rank": "○",
-    "forecast": "+0.7%",
+    "forecast": "+0.8%",
     "previous": "+0.4%"
    },
    {
@@ -2706,7 +2576,7 @@
     "country": "ユーロ圏",
     "name": "欧)ZEW景況感調査",
     "rank": "△",
-    "forecast": "+24.9",
+    "forecast": "+23.0",
     "previous": "+26.5"
    },
    {
@@ -2714,7 +2584,7 @@
     "country": "ユーロ圏",
     "name": "欧)鉱工業生産 [前月比/前年比]",
     "rank": "△",
-    "forecast": "-1.0%",
+    "forecast": "-0.1%",
     "previous": "+0.2%"
    },
    {
@@ -2738,7 +2608,7 @@
     "country": "カナダ",
     "name": "加)住宅着工件数",
     "rank": "○",
-    "forecast": "24.25万件",
+    "forecast": "25.00万件",
     "previous": "24.46万件"
    },
    {
@@ -2754,7 +2624,7 @@
     "country": "米国",
     "name": "米)生産者物価指数[前月比/前年比]",
     "rank": "S",
-    "forecast": "-0.2%",
+    "forecast": "-0.1%",
     "previous": "+0.3%"
    },
    {
@@ -2762,7 +2632,7 @@
     "country": "米国",
     "name": "米)NY連銀製造業景気指数",
     "rank": "A",
-    "forecast": "+9.5",
+    "forecast": "+10.0",
     "previous": "+7.8"
    },
    {
