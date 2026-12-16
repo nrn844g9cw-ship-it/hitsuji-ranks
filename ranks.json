@@ -1,193 +1,7 @@
 {
- "updatedAt": "2026-12-16T05:26:38+09:00",
+ "updatedAt": "2026-12-16T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-17": [
-   {
-    "time": "07:50",
-    "country": "オーストラリア",
-    "name": "豪)ブロックRBA総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "08:10",
-    "country": "米国",
-    "name": "米)バーキン：リッチモンド連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "08:30",
-    "country": "米国",
-    "name": "米)グールズビー：シカゴ連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "09:30",
-    "country": "オーストラリア",
-    "name": "豪)RBA議事録公表(11月2日・3日開催分)",
-    "rank": "◎",
-    "forecast": "-",
-    "previous": "-"
-   },
-   {
-    "time": "13:30",
-    "country": "日本",
-    "name": "日)第三次産業活動指数",
-    "rank": "×",
-    "forecast": "+0.1%",
-    "previous": "-0.1%"
-   },
-   {
-    "time": "16:00",
-    "country": "英国",
-    "name": "英)失業率",
-    "rank": "◎",
-    "forecast": "-",
-    "previous": "4.4%"
-   },
-   {
-    "time": "19:00",
-    "country": "ドイツ",
-    "name": "独)ZEW景況感調査",
-    "rank": "○",
-    "forecast": "+28.8",
-    "previous": "+28.1"
-   },
-   {
-    "time": "19:00",
-    "country": "ユーロ圏",
-    "name": "欧)ZEW景況感調査",
-    "rank": "△",
-    "forecast": "-",
-    "previous": "+18.5"
-   },
-   {
-    "time": "19:00",
-    "country": "カナダ",
-    "name": "加)中古住宅販売件数",
-    "rank": "△",
-    "forecast": "-",
-    "previous": "-2.3%"
-   },
-   {
-    "time": "21:30",
-    "country": "米国",
-    "name": "米)ムサレム：セントルイス連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "22:15",
-    "country": "カナダ",
-    "name": "加)住宅着工件数",
-    "rank": "○",
-    "forecast": "24.00万件",
-    "previous": "24.89万件"
-   },
-   {
-    "time": "22:30",
-    "country": "カナダ",
-    "name": "加)国際証券取扱高",
-    "rank": "×",
-    "forecast": "-",
-    "previous": "-173.1億"
-   },
-   {
-    "time": "22:30",
-    "country": "米国",
-    "name": "米)小売売上高",
-    "rank": "S",
-    "forecast": "+0.1%",
-    "previous": "+0.8%"
-   },
-   {
-    "time": "22:30",
-    "country": "米国",
-    "name": "米)輸入物価指数 [前月比/前年比]",
-    "rank": "BB",
-    "forecast": "+0.7%",
-    "previous": "+1.1%"
-   },
-   {
-    "time": "23:10",
-    "country": "米国",
-    "name": "米)ウォラーFRB理事の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "23:15",
-    "country": "米国",
-    "name": "米)鉱工業生産",
-    "rank": "A",
-    "forecast": "+0.1%",
-    "previous": "+0.7%"
-   },
-   {
-    "time": "23:15",
-    "country": "米国",
-    "name": "米)設備稼働率",
-    "rank": "B",
-    "forecast": "76.8%",
-    "previous": "76.9%"
-   },
-   {
-    "time": "23:30",
-    "country": "米国",
-    "name": "米)ハマック：クリーブランド連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "24:00",
-    "country": "米国",
-    "name": "米)企業在庫",
-    "rank": "C",
-    "forecast": "+0.5%",
-    "previous": "+0.4%"
-   },
-   {
-    "time": "24:00",
-    "country": "米国",
-    "name": "米)NAHB住宅市場指数",
-    "rank": "C",
-    "forecast": "29",
-    "previous": "29"
-   },
-   {
-    "time": "28:25",
-    "country": "米国",
-    "name": "米)ウィリアムズ：NY連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "米株 引け後",
-    "country": "米国",
-    "name": "米)NVIDIA決算",
-    "rank": "S",
-    "forecast": "大手企業決算",
-    "previous": ""
-   },
-   {
-    "time": "翌 06:45",
-    "country": "ニュージーランド",
-    "name": "NZ)第3四半期生産者物価指数",
-    "rank": "○",
-    "forecast": "-",
-    "previous": "+1.6%"
-   }
-  ],
   "2026-11-18": [
    {
     "time": "06:45",
@@ -2674,7 +2488,7 @@
     "country": "ニュージーランド",
     "name": "NZ)第3四半期経常収支",
     "rank": "○",
-    "forecast": "-95.00億",
+    "forecast": "-93.00億",
     "previous": "-16.70億"
    },
    {
@@ -2690,7 +2504,7 @@
     "country": "日本",
     "name": "日)貿易収支(通関ベース)",
     "rank": "×",
-    "forecast": "-6201億",
+    "forecast": "-6021億",
     "previous": "-4765億"
    },
    {
@@ -2698,7 +2512,7 @@
     "country": "日本",
     "name": "日)機械受注 [前月比/前年比]",
     "rank": "×",
-    "forecast": "+1.3%",
+    "forecast": "+1.5%",
     "previous": "-0.3%"
    },
    {
@@ -2738,7 +2552,7 @@
     "country": "フランス",
     "name": "仏)製造業PMI【速報値】",
     "rank": "○",
-    "forecast": "47.5",
+    "forecast": "48.0",
     "previous": "47.6"
    },
    {
@@ -2746,7 +2560,7 @@
     "country": "フランス",
     "name": "仏)非製造業PMI【速報値】",
     "rank": "○",
-    "forecast": "47.7",
+    "forecast": "48.1",
     "previous": "47.7"
    },
    {
@@ -2778,7 +2592,7 @@
     "country": "ユーロ圏",
     "name": "欧)非製造業PMI【速報値】",
     "rank": "○",
-    "forecast": "51.5",
+    "forecast": "51.6",
     "previous": "51.4"
    },
    {
@@ -2786,7 +2600,7 @@
     "country": "英国",
     "name": "英)製造業PMI【速報値】",
     "rank": "◎",
-    "forecast": "52.8",
+    "forecast": "52.9",
     "previous": "53.0"
    },
    {
@@ -2794,11 +2608,11 @@
     "country": "英国",
     "name": "英)非製造業PMI【速報値】",
     "rank": "○",
-    "forecast": "52.9",
+    "forecast": "53.0",
     "previous": "53.3"
    },
    {
-    "time": "19:30",
+    "time": "19:00",
     "country": "ユーロ圏",
     "name": "欧)貿易収支",
     "rank": "×",
@@ -2874,7 +2688,7 @@
     "country": "米国",
     "name": "米)NAHB住宅市場指数",
     "rank": "C",
-    "forecast": "27",
+    "forecast": "25",
     "previous": "25"
    },
    {
