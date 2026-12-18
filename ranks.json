@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T05:26:38+09:00",
+ "updatedAt": "2026-12-18T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
   "2026-11-19": [
@@ -2738,7 +2738,7 @@
     "country": "英国",
     "name": "英)小売売上高[前月比/前年比]",
     "rank": "◎",
-    "forecast": "-0.2%",
+    "forecast": "-0.3%",
     "previous": "+0.7%"
    },
    {
@@ -2746,7 +2746,7 @@
     "country": "ドイツ",
     "name": "独)GFK消費者信頼感調査",
     "rank": "×",
-    "forecast": "-29.3",
+    "forecast": "-29.8",
     "previous": "-30.2"
    },
    {
@@ -2786,7 +2786,7 @@
     "country": "米国",
     "name": "米)第3四半期経常収支",
     "rank": "BB",
-    "forecast": "-3175億",
+    "forecast": "-3350億",
     "previous": "-2460億"
    },
    {
@@ -2794,7 +2794,7 @@
     "country": "米国",
     "name": "米)景気先行指数",
     "rank": "A",
-    "forecast": "±0.0%",
+    "forecast": "-0.1%",
     "previous": "-0.3%"
    },
    {
@@ -2802,8 +2802,16 @@
     "country": "米国",
     "name": "米)ミシガン大学消費者信頼感指数【確報値】",
     "rank": "A",
-    "forecast": "56.0",
+    "forecast": "55.8",
     "previous": "55.7"
+   },
+   {
+    "time": "25:00",
+    "country": "米国",
+    "name": "米)ボウマンFRB副議長の発言(投票権あり)",
+    "rank": "AA",
+    "forecast": "要人発言",
+    "previous": ""
    }
   ]
  }
