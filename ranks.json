@@ -1,105 +1,7 @@
 {
- "updatedAt": "2026-12-19T20:39:35+09:00",
+ "updatedAt": "2026-12-20T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-20": [
-   {
-    "time": "06:00",
-    "country": "米国",
-    "name": "米)バーキン：リッチモンド連銀総裁の発言(投票権なし)",
-    "rank": "BB",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "08:30",
-    "country": "日本",
-    "name": "日)全国消費者物価指数",
-    "rank": "◎",
-    "forecast": "+2.5%",
-    "previous": "+2.1%"
-   },
-   {
-    "time": "08:30",
-    "country": "米国",
-    "name": "米)ポールソン：フィラデルフィア連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "09:01",
-    "country": "英国",
-    "name": "英)GFK消費者信頼感調査",
-    "rank": "×",
-    "forecast": "-22",
-    "previous": "-24"
-   },
-   {
-    "time": "16:00",
-    "country": "英国",
-    "name": "英)小売売上高[前月比/前年比]",
-    "rank": "◎",
-    "forecast": "±0.0%",
-    "previous": "-0.4%"
-   },
-   {
-    "time": "16:00",
-    "country": "ドイツ",
-    "name": "独)生産者物価指数 [前期比/前年比]",
-    "rank": "×",
-    "forecast": "+1.0%",
-    "previous": "+1.9%"
-   },
-   {
-    "time": "17:30",
-    "country": "ユーロ",
-    "name": "欧)ラガルドECB総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "22:00",
-    "country": "ドイツ",
-    "name": "独)ナーゲル独連銀総裁の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "22:25",
-    "country": "米国",
-    "name": "米)ウォラーFRB理事の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "22:30",
-    "country": "カナダ",
-    "name": "加)小売売上高",
-    "rank": "◎",
-    "forecast": "+0.7%",
-    "previous": "+1.2%"
-   },
-   {
-    "time": "24:00",
-    "country": "米国",
-    "name": "米)ミシガン大学消費者信頼感指数【確報値】",
-    "rank": "A",
-    "forecast": "51.5",
-    "previous": "51.0"
-   },
-   {
-    "time": "26:15",
-    "country": "米国",
-    "name": "米)クックFRB理事の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   }
-  ],
   "2026-11-23": [
    {
     "time": "06:45",
@@ -2626,6 +2528,248 @@
     "rank": "AA",
     "forecast": "要人発言",
     "previous": ""
+   }
+  ],
+  "2026-12-21": [
+   {
+    "time": "09:30",
+    "country": "オーストラリア",
+    "name": "豪)民間部門信用 [前月比/前年比]",
+    "rank": "△",
+    "forecast": "+0.4%",
+    "previous": "+0.4%"
+   },
+   {
+    "time": "20:00",
+    "country": "英国",
+    "name": "英)CBI流通取引調査",
+    "rank": "×",
+    "forecast": "-",
+    "previous": "+9"
+   },
+   {
+    "time": "22:30",
+    "country": "米国",
+    "name": "米)シカゴ連銀全米活動指数",
+    "rank": "C",
+    "forecast": "±0.00",
+    "previous": "-0.06"
+   },
+   {
+    "time": "-",
+    "country": "米国",
+    "name": "米)注目度の高い経済指標の発表はない",
+    "rank": "",
+    "forecast": "-",
+    "previous": "-"
+   }
+  ],
+  "2026-12-22": [
+   {
+    "time": "09:30",
+    "country": "オーストラリア",
+    "name": "豪)RBA議事録公表(12月7日・8日開催分)",
+    "rank": "◎",
+    "forecast": "-",
+    "previous": "-"
+   },
+   {
+    "time": "16:00",
+    "country": "英国",
+    "name": "英)第3四半期GDP【改定値】 [前期比/前年比]",
+    "rank": "○",
+    "forecast": "+0.7%",
+    "previous": "+0.7%"
+   },
+   {
+    "time": "16:00",
+    "country": "英国",
+    "name": "英)第3四半期経常収支",
+    "rank": "○",
+    "forecast": "-",
+    "previous": "-199億"
+   },
+   {
+    "time": "24:00",
+    "country": "米国",
+    "name": "米)消費者信頼感指数",
+    "rank": "AA",
+    "forecast": "101.5",
+    "previous": "103.3"
+   },
+   {
+    "time": "24:00",
+    "country": "米国",
+    "name": "米)リッチモンド連銀製造業指数",
+    "rank": "C",
+    "forecast": "+4",
+    "previous": "+3"
+   },
+   {
+    "time": "27:00",
+    "country": "米国",
+    "name": "米)20年債入札",
+    "rank": "AA",
+    "forecast": "130億ドル",
+    "previous": ""
+   }
+  ],
+  "2026-12-23": [
+   {
+    "time": "08:50",
+    "country": "日本",
+    "name": "日)BOJ議事要旨公表(10月29日・30日開催分)",
+    "rank": "○",
+    "forecast": "-",
+    "previous": "-"
+   },
+   {
+    "time": "15:00",
+    "country": "日本",
+    "name": "日)工作機械受注",
+    "rank": "×",
+    "forecast": "-",
+    "previous": "+46.2%"
+   },
+   {
+    "time": "16:00",
+    "country": "ドイツ",
+    "name": "独)輸入物価指数 [前月比/前年比]",
+    "rank": "×",
+    "forecast": "-",
+    "previous": "+1.8%"
+   },
+   {
+    "time": "21:00",
+    "country": "米国",
+    "name": "米)MBA住宅ローン申請指数",
+    "rank": "C",
+    "forecast": "-",
+    "previous": "-0.9%"
+   },
+   {
+    "time": "22:30",
+    "country": "カナダ",
+    "name": "加)GDP[前月比/前年比]",
+    "rank": "○",
+    "forecast": "+0.2%",
+    "previous": "-0.3%"
+   },
+   {
+    "time": "22:30",
+    "country": "米国",
+    "name": "米)個人所得",
+    "rank": "S",
+    "forecast": "+0.3%",
+    "previous": "+0.7%"
+   },
+   {
+    "time": "22:30",
+    "country": "米国",
+    "name": "米)第3四半期GDP【確報値】",
+    "rank": "AA",
+    "forecast": "+4.3%",
+    "previous": "+4.3%"
+   },
+   {
+    "time": "22:30",
+    "country": "米国",
+    "name": "米)耐久財受注",
+    "rank": "A",
+    "forecast": "-0.5%",
+    "previous": "+0.2%"
+   },
+   {
+    "time": "24:00",
+    "country": "米国",
+    "name": "米)新築住宅販売件数",
+    "rank": "A",
+    "forecast": "65.0万件",
+    "previous": "70.1万件"
+   },
+   {
+    "time": "24:30",
+    "country": "米国",
+    "name": "米)週間原油在庫",
+    "rank": "BB",
+    "forecast": "-",
+    "previous": "-207.4万"
+   }
+  ],
+  "2026-12-24": [
+   {
+    "time": "未定",
+    "country": "日本",
+    "name": "日)植田日銀総裁の発言",
+    "rank": "◎",
+    "forecast": "要人発言",
+    "previous": ""
+   },
+   {
+    "time": "14:00",
+    "country": "日本",
+    "name": "日)景気先行CI指数【改定値】",
+    "rank": "×",
+    "forecast": "-",
+    "previous": "117.3"
+   },
+   {
+    "time": "22:30",
+    "country": "米国",
+    "name": "米)新規失業保険申請件数",
+    "rank": "AA",
+    "forecast": "19.0万件",
+    "previous": "18.1万件"
+   },
+   {
+    "time": "24:30",
+    "country": "米国",
+    "name": "米)週間天然ガス貯蔵量",
+    "rank": "B",
+    "forecast": "-",
+    "previous": "-55"
+   }
+  ],
+  "2026-12-25": [
+   {
+    "time": "08:30",
+    "country": "日本",
+    "name": "日)東京都区部消費者物価指数",
+    "rank": "◎",
+    "forecast": "+3.2%",
+    "previous": "+2.8%"
+   },
+   {
+    "time": "08:30",
+    "country": "日本",
+    "name": "日)失業率",
+    "rank": "×",
+    "forecast": "2.4%",
+    "previous": "2.4%"
+   },
+   {
+    "time": "14:00",
+    "country": "日本",
+    "name": "日)住宅着工戸数",
+    "rank": "×",
+    "forecast": "+0.4%",
+    "previous": "-10.0%"
+   },
+   {
+    "time": "14:00",
+    "country": "日本",
+    "name": "日)建設工事受注",
+    "rank": "×",
+    "forecast": "-",
+    "previous": "+39.9%"
+   },
+   {
+    "time": "-",
+    "country": "米国",
+    "name": "米)注目度の高い経済指標の発表はない",
+    "rank": "",
+    "forecast": "-",
+    "previous": "-"
    }
   ]
  }
