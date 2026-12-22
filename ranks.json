@@ -1,129 +1,7 @@
 {
- "updatedAt": "2026-12-22T05:26:38+09:00",
+ "updatedAt": "2026-12-22T20:39:35+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-23": [
-   {
-    "time": "06:45",
-    "country": "ニュージーランド",
-    "name": "NZ)第3四半期小売売上高",
-    "rank": "◎",
-    "forecast": "+0.5%",
-    "previous": "-0.5%"
-   },
-   {
-    "time": "17:15",
-    "country": "フランス",
-    "name": "仏)製造業PMI【速報値】",
-    "rank": "○",
-    "forecast": "49.8",
-    "previous": "49.5"
-   },
-   {
-    "time": "17:15",
-    "country": "フランス",
-    "name": "仏)非製造業PMI【速報値】",
-    "rank": "○",
-    "forecast": "47.3",
-    "previous": "46.2"
-   },
-   {
-    "time": "17:30",
-    "country": "ドイツ",
-    "name": "独)製造業PMI【速報値】",
-    "rank": "◎",
-    "forecast": "54.1",
-    "previous": "54.2"
-   },
-   {
-    "time": "17:30",
-    "country": "ドイツ",
-    "name": "独)非製造業PMI【速報値】",
-    "rank": "○",
-    "forecast": "52.3",
-    "previous": "52.5"
-   },
-   {
-    "time": "18:00",
-    "country": "ユーロ圏",
-    "name": "欧)製造業PMI【速報値】",
-    "rank": "◎",
-    "forecast": "52.7",
-    "previous": "52.7"
-   },
-   {
-    "time": "18:00",
-    "country": "ユーロ圏",
-    "name": "欧)非製造業PMI【速報値】",
-    "rank": "○",
-    "forecast": "51.9",
-    "previous": "51.4"
-   },
-   {
-    "time": "18:30",
-    "country": "英国",
-    "name": "英)製造業PMI【速報値】",
-    "rank": "◎",
-    "forecast": "53.0",
-    "previous": "52.8"
-   },
-   {
-    "time": "18:30",
-    "country": "英国",
-    "name": "英)非製造業PMI【速報値】",
-    "rank": "◎",
-    "forecast": "53.0",
-    "previous": "52.8"
-   },
-   {
-    "time": "22:00",
-    "country": "英国",
-    "name": "英)ピルMPC理事の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "22:30",
-    "country": "米国",
-    "name": "米)シカゴ連銀全米活動指数",
-    "rank": "C",
-    "forecast": "+0.20",
-    "previous": "+0.07"
-   },
-   {
-    "time": "23:45",
-    "country": "米国",
-    "name": "米)製造業PMI【速報値】",
-    "rank": "AA",
-    "forecast": "54.5",
-    "previous": "54.9"
-   },
-   {
-    "time": "23:45",
-    "country": "米国",
-    "name": "米)非製造業PMI【速報値】",
-    "rank": "A",
-    "forecast": "55.6",
-    "previous": "56.1"
-   },
-   {
-    "time": "27:00",
-    "country": "米国",
-    "name": "米)2年債入札",
-    "rank": "A",
-    "forecast": "690億ドル",
-    "previous": ""
-   },
-   {
-    "time": "翌 06:00",
-    "country": "米国",
-    "name": "米)ウィリアムズ：NY連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   }
-  ],
   "2026-11-24": [
    {
     "time": "06:00",
@@ -2586,7 +2464,7 @@
     "country": "英国",
     "name": "英)第3四半期経常収支",
     "rank": "○",
-    "forecast": "-",
+    "forecast": "-185億",
     "previous": "-199億"
    },
    {
@@ -2594,7 +2472,7 @@
     "country": "米国",
     "name": "米)消費者信頼感指数",
     "rank": "AA",
-    "forecast": "101.5",
+    "forecast": "101.8",
     "previous": "103.3"
    },
    {
