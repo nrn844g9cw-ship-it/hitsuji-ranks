@@ -1,89 +1,7 @@
 {
- "updatedAt": "2026-12-23T05:26:38+09:00",
+ "updatedAt": "2026-12-23T20:39:34+09:00",
  "source": "https://kissfx.com/",
  "days": {
-  "2026-11-24": [
-   {
-    "time": "06:00",
-    "country": "米国",
-    "name": "米)ウィリアムズ：NY連銀総裁の発言(投票権あり)",
-    "rank": "AA",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "18:00",
-    "country": "ドイツ",
-    "name": "独)IFO景況指数",
-    "rank": "○",
-    "forecast": "90.5",
-    "previous": "90.2"
-   },
-   {
-    "time": "20:00",
-    "country": "英国",
-    "name": "英)CBI流通取引調査",
-    "rank": "×",
-    "forecast": "-28",
-    "previous": "-10"
-   },
-   {
-    "time": "21:30",
-    "country": "英国",
-    "name": "英)グリーンMPC委員の発言",
-    "rank": "△",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "23:00",
-    "country": "米国",
-    "name": "米)S＆P/ケース・シラー住宅価格指数 [前月比/前年比]",
-    "rank": "BB",
-    "forecast": "+0.20%",
-    "previous": "+0.27%"
-   },
-   {
-    "time": "23:00",
-    "country": "米国",
-    "name": "米)住宅価格指数",
-    "rank": "BB",
-    "forecast": "+0.2%",
-    "previous": "+0.3%"
-   },
-   {
-    "time": "24:00",
-    "country": "米国",
-    "name": "米)消費者信頼感指数",
-    "rank": "AA",
-    "forecast": "92.5",
-    "previous": "91.7"
-   },
-   {
-    "time": "24:00",
-    "country": "米国",
-    "name": "米)リッチモンド連銀製造業指数",
-    "rank": "C",
-    "forecast": "-2",
-    "previous": "-2"
-   },
-   {
-    "time": "25:30",
-    "country": "カナダ",
-    "name": "加)マックレムBOC総裁の発言",
-    "rank": "◎",
-    "forecast": "要人発言",
-    "previous": ""
-   },
-   {
-    "time": "27:00",
-    "country": "米国",
-    "name": "米)5年債入札",
-    "rank": "A",
-    "forecast": "700億ドル",
-    "previous": ""
-   }
-  ],
   "2026-11-25": [
    {
     "time": "09:30",
@@ -2514,7 +2432,7 @@
     "country": "ドイツ",
     "name": "独)輸入物価指数 [前月比/前年比]",
     "rank": "×",
-    "forecast": "-",
+    "forecast": "-0.2%",
     "previous": "+1.8%"
    },
    {
@@ -2532,6 +2450,14 @@
     "rank": "○",
     "forecast": "+0.2%",
     "previous": "-0.3%"
+   },
+   {
+    "time": "22:30",
+    "country": "米国",
+    "name": "米)新規失業保険申請件数",
+    "rank": "AA",
+    "forecast": "19.0万件",
+    "previous": "18.1万件"
    },
    {
     "time": "22:30",
@@ -2554,7 +2480,7 @@
     "country": "米国",
     "name": "米)耐久財受注",
     "rank": "A",
-    "forecast": "-0.5%",
+    "forecast": "-0.7%",
     "previous": "+0.2%"
    },
    {
@@ -2572,6 +2498,14 @@
     "rank": "BB",
     "forecast": "-",
     "previous": "-207.4万"
+   },
+   {
+    "time": "26:00",
+    "country": "米国",
+    "name": "米)週間天然ガス貯蔵量",
+    "rank": "B",
+    "forecast": "-",
+    "previous": "-55"
    }
   ],
   "2026-12-24": [
@@ -2592,20 +2526,12 @@
     "previous": "117.3"
    },
    {
-    "time": "22:30",
+    "time": "-",
     "country": "米国",
-    "name": "米)新規失業保険申請件数",
-    "rank": "AA",
-    "forecast": "19.0万件",
-    "previous": "18.1万件"
-   },
-   {
-    "time": "24:30",
-    "country": "米国",
-    "name": "米)週間天然ガス貯蔵量",
-    "rank": "B",
+    "name": "米)注目度の高い経済指標の発表はない",
+    "rank": "",
     "forecast": "-",
-    "previous": "-55"
+    "previous": "-"
    }
   ],
   "2026-12-25": [
